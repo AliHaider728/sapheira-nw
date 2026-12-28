@@ -1,0 +1,6 @@
+{
+  "name": "Sapheira",
+  "description": "Sapheira — a four-section interactive sapphire ring journey in Playfair Display.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
